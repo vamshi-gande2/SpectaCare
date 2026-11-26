@@ -79,7 +79,14 @@ SpectaCare is a privacy-first Android application built with **Kotlin**, **Jetpa
 2. Open `SpectaCare/android` in Android Studio and wait for Gradle Sync (`8.11.1`).
 3. Click **Run** on an Android emulator (API 26–35) or physical Android phone with USB Debugging enabled.
 
-### Option B: Command Line (Gradle)
+### Option B: One-Command Emulator Launch (Pre-Configured)
+From `SpectaCare/`:
+```powershell
+.\run-spectacare.ps1
+```
+This script builds `app-debug.apk`, boots the pre-configured `SpectaCare_Pixel_API35` Android 15 emulator (if no device is connected), installs the app, and launches `MainActivity`.
+
+### Option C: Command Line (Gradle)
 From `SpectaCare/android`:
 ```powershell
 .\gradlew.bat testDebugUnitTest lintDebug assembleDebug assembleRelease
