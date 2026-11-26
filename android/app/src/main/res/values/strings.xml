@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SpectaCare</string>
+    <string name="notification_channel_name">Spectacle Reminders</string>
+    <string name="notification_channel_description">Periodic reminders to wear your spectacles while using your phone.</string>
+    <string name="family_channel_name">Family Alerts</string>
+    <string name="family_channel_description">Optional alerts for paired family members after repeated missed spectacle reminders.</string>
+</resources>

@@ -1,0 +1,19 @@
+# SpectaCare Android + AI Project
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.cxx/
+*.jks
+*.keystore
+google-services.json
+__pycache__/
+*.pyc
+.venv/
+venv/
+datasets/
+ml/artifacts/*.pt
+ml/artifacts/*.tflite

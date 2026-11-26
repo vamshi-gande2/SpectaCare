@@ -1,0 +1,8 @@
+torch>=2.2.0
+torchvision>=0.17.0
+pillow>=10.0.0
+huggingface_hub>=0.25.0
+numpy>=1.26.0
+scikit-learn>=1.4.0
+tflite>=2.10.0
+flatbuffers>=24.0.0

@@ -1,0 +1,51 @@
+{
+  "model": "MobileNetV2 (ImageNet pretrained, fine-tuned, TFLite v3 float32)",
+  "input_shape": [
+    1,
+    128,
+    128,
+    3
+  ],
+  "best_val_accuracy": 0.9766,
+  "test_accuracy": 0.9851,
+  "test_samples": 201,
+  "confusion_matrix": [
+    [
+      144,
+      1
+    ],
+    [
+      2,
+      54
+    ]
+  ],
+  "classification_report": {
+    "no_spectacles": {
+      "precision": 0.9863013698630136,
+      "recall": 0.993103448275862,
+      "f1-score": 0.9896907216494846,
+      "support": 145.0
+    },
+    "spectacles": {
+      "precision": 0.9818181818181818,
+      "recall": 0.9642857142857143,
+      "f1-score": 0.972972972972973,
+      "support": 56.0
+    },
+    "accuracy": 0.9850746268656716,
+    "macro avg": {
+      "precision": 0.9840597758405978,
+      "recall": 0.9786945812807881,
+      "f1-score": 0.9813318473112288,
+      "support": 201.0
+    },
+    "weighted avg": {
+      "precision": 0.985052322447538,
+      "recall": 0.9850746268656716,
+      "f1-score": 0.9850330404261778,
+      "support": 201.0
+    }
+  },
+  "tflite_size_kb": 8641.58,
+  "tflite_vs_pytorch_max_abs_diff": 2.6710331439971924e-06
+}
